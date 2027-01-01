@@ -87,3 +87,10 @@ Download and unzip into your skills directory:
 - **Claude Code:** `~/.claude/skills/block-claude-sift/`
 
 Then ask your agent: *"Run `block-claude-sift` to check my laptop for Claude's Sift tracker and help me block it."*
+
+---
+
+## Disclaimer & Legal Notices
+
+- **Non-affiliation & Trademarks:** This repository is an independent community utility and is not affiliated with, endorsed by, sponsored by, or supported by Anthropic, PBC or Sift Science, Inc. *Claude*, *Claude Code*, and *Anthropic* are trademarks of Anthropic, PBC, referenced strictly for identification and compatibility.
+- **EU Text and Data Mining (TDM) Opt-Out:** Pursuant to **Article 4(3) of Directive (EU) 2019/790** (the EU Digital Single Market Copyright Directive), the author expressly reserves all rights against automated text and data mining (TDM), web scraping, and machine-learning/AI model training on the contents of this repository — including by Anthropic, PBC, its crawlers, and other AI training pipelines. Human use, inspection, and sharing of this tool remain freely permitted.
