@@ -471,6 +471,19 @@ def print_human_report(summary: dict[str, Any], since_mode: bool) -> None:
             if r["page_url_patterns"]:
                 top_urls = ", ".join(f"{u} ({c})" for u, c in list(r["page_url_patterns"].items())[:6])
                 print(f"  Captured URLs (UUIDs masked): {top_urls}")
+        verified_js = [s for s in r["scripts"] if s.get("gzip_decompressed")]
+        if verified_js:
+            s = verified_js[0]
+            markers = []
+            if s.get("contains_fingerprint"):
+                markers.append("FingerprintJS")
+            if s.get("contains_hexagon"):
+                markers.append("hexagon")
+            marker_str = " + ".join(markers) if markers else "no markers"
+            print(
+                f"  Verified Sift JS: {s['url']} "
+                f"(gzip -> {s.get('decompressed_bytes', 0):,} B; {marker_str} confirmed)"
+            )
         if since_mode and "post_since" in r and r["kind"] == "claude_desktop":
             ps = r["post_since"]
             print(f"  Post-block check (since {ps['since_utc']}):")
